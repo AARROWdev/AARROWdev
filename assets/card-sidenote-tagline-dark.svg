@@ -7,7 +7,7 @@
 <defs><radialGradient id="g"><stop offset="0" stop-color="#f472b6" stop-opacity="0.28"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient></defs><circle class="gl" cx="1164" cy="30" r="240" fill="url(#g)"/>
 <rect width="1224" height="6" fill="#f472b6"/>
 <text x="44" y="84" font-family="'JBM', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-weight="700" font-size="44" letter-spacing="-1" fill="#e8e8e8">Sidenote</text>
-<text font-family="'JBM', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="22" fill="#e8e8e8"><tspan x="44" y="128">A handy image and video</tspan><tspan x="44" y="158" fill="#8a8a8a">capture tool for Windows.</tspan></text>
+<text font-family="'JBM', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="22" fill="#e8e8e8"><tspan x="44" y="128">A handy image and video</tspan><tspan x="44" y="158" fill="#e8e8e8">capture tool for Windows.</tspan></text>
 <rect x="520" y="44" width="1" height="108" fill="#222222"/>
 <text x="556" y="84" font-family="'JBM', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="18" fill="#f472b6">capture · record · annotate · real redaction</text>
 <rect x="556" y="106" width="85" height="34" rx="17" fill="#141414" stroke="#222222"/><text x="599" y="129" text-anchor="middle" font-family="'JBM', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="17" fill="#e8e8e8">Python</text><rect x="651.2" y="106" width="65" height="34" rx="17" fill="#141414" stroke="#222222"/><text x="684" y="129" text-anchor="middle" font-family="'JBM', 'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="17" fill="#e8e8e8">Qt 6</text></g>

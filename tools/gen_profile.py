@@ -98,7 +98,7 @@ def card(c, mode, w=1224, h=196):
     s += f'<rect width="{w}" height="6" fill="{a}"/>\n'
     # left block: name / tagline / subtitle (top of the name cap ~ y 46, bottom of the subtitle ~ y 156)
     s += f'<text x="44" y="84" font-family="{MONO}" font-weight="700" font-size="44" letter-spacing="-1" fill="{t["fg"]}">{esc(c["name"])}</text>\n'
-    s += f'<text font-family="{MONO}" font-size="22" fill="{t["fg"]}"><tspan x="44" y="128">{esc(c["l1"])}</tspan><tspan x="44" y="158" fill="{t["muted"]}">{esc(c["l2"])}</tspan></text>\n'
+    s += f'<text font-family="{MONO}" font-size="22" fill="{t["fg"]}"><tspan x="44" y="128">{esc(c["l1"])}</tspan><tspan x="44" y="158" fill="{t["fg"] if c.get("l2_as_l1") else t["muted"]}">{esc(c["l2"])}</tspan></text>\n'
     s += f'<rect x="{DIV}" y="44" width="1" height="{h - 88}" fill="{t["line"]}"/>\n'
     # right block
     x = DIV + 36
@@ -136,7 +136,7 @@ CARDS = [
          stat='static pages · custom PHP admin', pills=['PHP', 'HTML/CSS/JS', 'Python']),
     dict(slug='play', name='PLAY', accent={'dark': '#ff8a3d', 'light': '#b85a12'}, l1='Your movies, on your Roku.', l2='Windows app + Roku TV app',
          stat='no accounts · no cloud · no transcoding', pills=['Python', 'Qt 6', 'BrightScript']),
-    dict(slug='sidenote-card', name='Sidenote', accent={'dark': '#f472b6', 'light': '#be185d'}, l1='A handy image and video', l2='capture tool for Windows.',
+    dict(slug='sidenote-tagline', name='Sidenote', accent={'dark': '#f472b6', 'light': '#be185d'}, l1='A handy image and video', l2='capture tool for Windows.', l2_as_l1=True,
          stat='capture · record · annotate · real redaction', pills=['Python', 'Qt 6']),
     dict(slug='workout-calendar', name='Workout Calendar', accent={'dark': '#4da3ff', 'light': '#1a6fd4'}, l1='Tap a day. Mark the workout.', l2='Android app',
          stat='no internet permission · no accounts · stays on the phone', pills=['Kotlin', 'Jetpack Compose', 'Room']),
