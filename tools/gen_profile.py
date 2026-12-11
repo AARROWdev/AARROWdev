@@ -136,6 +136,8 @@ CARDS = [
          stat='static pages · custom PHP admin', pills=['PHP', 'HTML/CSS/JS', 'Python']),
     dict(slug='play', name='PLAY', accent={'dark': '#ff8a3d', 'light': '#b85a12'}, l1='Your movies, on your Roku.', l2='Windows app + Roku TV app',
          stat='no accounts · no cloud · no transcoding', pills=['Python', 'Qt 6', 'BrightScript']),
+    dict(slug='sidenote', name='Sidenote', accent={'dark': '#f472b6', 'light': '#be185d'}, l1='A handy image and video capture tool for Windows.', l2='Windows app',
+         stat='capture · record · annotate · real redaction', pills=['Python', 'Qt 6']),
     dict(slug='workout-calendar', name='Workout Calendar', accent={'dark': '#4da3ff', 'light': '#1a6fd4'}, l1='Tap a day. Mark the workout.', l2='Android app',
          stat='no internet permission · no accounts · stays on the phone', pills=['Kotlin', 'Jetpack Compose', 'Room']),
 ]
